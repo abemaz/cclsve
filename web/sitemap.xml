@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cclsve.org/</loc></url>
-  <url><loc>https://cclsve.org/about</loc></url>
-  <url><loc>https://cclsve.org/contact</loc></url>
-  <url><loc>https://cclsve.org/five-levers</loc></url>
-  <url><loc>https://cclsve.org/elections</loc></url>
-  <url><loc>https://cclsve.org/events</loc></url>
-  <url><loc>https://cclsve.org/lobby-day-2026</loc></url>
-  <url><loc>https://cclsve.org/OctoberEarthDay2022</loc></url>
-  <url><loc>https://cclsve.org/terms</loc></url>
+  <url><loc>https://cclsve.org/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/about</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/contact</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/five-levers</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/elections</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/events</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/lobby-day-2026</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/OctoberEarthDay2022</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://cclsve.org/terms</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>
