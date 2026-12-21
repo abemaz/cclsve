@@ -1,0 +1,8 @@
+# Citizens' Climate Lobby, Silicon Valley East chapter
+# Everyone, including AI agents, is welcome to read this site.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+
+Sitemap: https://cclsve.org/sitemap.xml
